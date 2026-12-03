@@ -1,0 +1,9 @@
+[package]
+name = "asteroids3d"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+spaceball-rs = { path = "../spaceball-rs", features = ["hid"] }
+bevy = "0.18.1"
+rand = "0.10.1"
