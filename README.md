@@ -3,6 +3,14 @@
 A 3D Asteroids game in Bevy, played with a six-degrees-of-freedom controller
 through [spaceball-rs](../spaceball-rs).
 
+<p align="center">
+  <img src="docs/images/menu.png" alt="Asteroids 3D controller menu with a SpaceOrb on an Orbotron found" width="700">
+</p>
+
+<p align="center">
+  <img src="docs/images/play.png" alt="Asteroids 3D in play: asteroids around a planet, with the score and shields display" width="700">
+</p>
+
 ## Controllers
 
 At start the game scans for controllers and shows a menu:

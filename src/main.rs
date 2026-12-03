@@ -462,7 +462,7 @@ fn spawn_device_menu(mut commands: Commands, mut menu: ResMut<DeviceMenu>) {
                 MenuList,
             ));
             root.spawn((
-                Text::new("Up/Down + Enter, 1–9 or click to select    R: scan again"),
+                Text::new("Up/Down + Enter, 1-9 or click to select    R: scan again"),
                 TextFont { font_size: 14.0, ..default() },
                 TextColor(Color::srgb(0.6, 0.6, 0.7)),
             ));
@@ -570,7 +570,7 @@ fn rebuild_device_menu(
     };
     commands.entity(list).with_children(|list| {
         if menu.scanning {
-            list.spawn(line("Scanning for devices…".into(), Color::srgb(0.7, 0.7, 0.8)));
+            list.spawn(line("Scanning for devices...".into(), Color::srgb(0.7, 0.7, 0.8)));
             return;
         }
         if menu.devices.is_empty() {
